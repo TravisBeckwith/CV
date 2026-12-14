@@ -1,8 +1,8 @@
-# Travis Beckwith, Ph.D. — CV Website
+# Travis Beckwith, Ph.D.: CV Website
 
 🔗 **Live site:** [travisbeckwith.github.io/CV](https://travisbeckwith.github.io/CV)
 
-Personal CV website for a senior research scientist with 15+ years in neuroimaging, longitudinal data analysis, and MRI pipeline development. Covers research experience, open-source tools, publications, and technical background across academic, clinical, and industry settings.
+Personal CV website for a research scientist with 15+ years in neuroimaging, longitudinal data analysis, and MRI pipeline development. Covers research experience, open-source tools, publications, and technical background across academic, clinical, and industry settings.
 
 ## Stack
 
